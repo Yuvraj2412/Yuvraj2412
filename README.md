@@ -144,10 +144,6 @@ status:     open to collaborations in aerospace, robotics & embedded systems
   <img src="https://streak-stats.demolab.com?user=Yuvraj2412&theme=tokyonight&hide_border=true&background=0d1117" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuvraj2412&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
-</p>
-
 ---
 
 <p align="center">
