@@ -1,16 +1,17 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ===================== ANIMATED 3D-STYLE HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Yuvraj%20Singh%20Tomar&fontSize=46&fontColor=00f0ff&fontAlignY=38&desc=Avionics%20%C2%B7%20Swarm%20Intelligence%20%C2%B7%20FPGA%20%C2%B7%20Satellite%20Comms&descAlignY=60&descSize=17&animation=fadeIn" />
+  <img src="./assets/orbit-banner.svg" alt="Yuvraj Singh Tomar - animated orbit banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+ECE+%28Avionics%29+%40+IIST;%24+cat+focus.txt+%E2%86%92+decentralized+swarms+%26+ROS+2;%24+cat+hardware.txt+%E2%86%92+Zynq-7000+FPGA+%26+analog+design;%24+cat+signals.txt+%E2%86%92+LEO+satellite+DSP" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+ECE+%28Avionics%29+%40+IIST;%24+cat+focus.txt+%E2%86%92+decentralized+swarms+%26+ROS+2;%24+cat+hardware.txt+%E2%86%92+Zynq-7000+FPGA+%26+RF+design;%24+cat+signals.txt+%E2%86%92+LEO+satellite+DSP;%24+ssh+future+%E2%86%92+connection+established" alt="typing intro" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yuvraj-singh-tomar-sc24b137"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:tomaryuvraj782@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Yuvraj2412&label=PROFILE%20VIEWS&color=00f0ff&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-00f0ff?style=for-the-badge&labelColor=0d1117" />
 </p>
 
 ---
@@ -34,69 +35,100 @@ status:     open to collaborations in aerospace, robotics & embedded systems
 | | |
 |---|---|
 | 🛰️ **Research** | Decentralized swarm intelligence with **ROS 2** & RL |
-| 🔧 **Hardware** | **Zynq-7000 (PYNQ-Z2)** FPGA design, analog instrumentation |
+| 🔧 **Hardware** | **Zynq-7000 (PYNQ-Z2)** FPGA design, RF & analog instrumentation |
 | 📡 **Core domain** | Signal processing, control logic, computer vision |
 | 🚁 **Internship** | Autonomous ROS 2 leader-follower UAV swarm at ISRO-NESAC |
 
 ---
 
-## `~/projects`
+## `~/skills`
 
-### 🛰️ Swarm, Autonomy & Path Planning
-| Repo | What's inside | Stack |
-|---|---|---|
-| [**Swarm-Project-in-going-**](https://github.com/Yuvraj2412/Swarm-Project-in-going-) | A\*+PSO planning, ring-coupled unicycle circumnavigation, myopic coverage path planning, rendezvous, swarm pattern formation, risk-aware planetary-rover planning | `MATLAB` `Python` |
-| [**SKYFORCE**](https://github.com/Yuvraj2412/SKYFORCE) | Anti-drone interceptor, Team 08 hackathon entry | `Drones` `Autonomy` |
+<h3 align="center">⚛️ Full-stack web</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,supabase,js,html,css&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Stack-React_·_Node.js_·_Supabase-00C853?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Auth_·_Database_·_Backend-Shipped_for_clients-3ECF8E?style=for-the-badge" />
+</p>
 
-### 📡 Signals & Communication
-| Repo | What's inside | Stack |
-|---|---|---|
-| [**Doppler-Compensated Demodulation of a LEO Satellite Downlink**](https://github.com/Yuvraj2412/Doppler-Compensated-Demodulation-and-Noise-Suppression-of-a-LEO-Satellite-Downlink-QPSK-) | Doppler compensation, QPSK demodulation and noise suppression for a LEO downlink | `MATLAB` `DSP` |
+<h3 align="center">🛰️ Swarm intelligence &amp; autonomy</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,matlab,ros,linux&theme=dark" />
+  <img src="https://img.shields.io/badge/Simulink-FF6C37?style=for-the-badge&logo=mathworks&logoColor=white" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Path_Planning-A*_·_PSO_·_Coverage-00B8D9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Multi--Agent-Rendezvous_·_Formation_Control-7B61FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UAV-Leader--Follower_Swarm-FF6F00?style=for-the-badge" />
+</p>
 
-### 🔧 Digital Design
-| Repo | What's inside | Stack |
-|---|---|---|
-| [**Reaction-Timer-FPGA-Game**](https://github.com/Yuvraj2412/Reaction-Timer-FPGA-Game) | Reaction-time game with FSM-based control on a Zynq-7000 board | `Verilog` `Vivado` `FPGA` |
+<h3 align="center">📡 Signals &amp; satellite comms</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/DSP-Doppler_·_QPSK_·_Noise_Suppression-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LEO_Downlink-Meteor--M_LRPT-2C5364?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Keysight_ADS-RF_Design-5A5A5A?style=for-the-badge" />
+</p>
 
-### 🏆 Hackathons
-| Repo | What's inside |
-|---|---|
-| [**Hack_Orbital**](https://github.com/Yuvraj2412/Hack_Orbital) | Hackathon project, space/orbital theme |
+<h3 align="center">🔩 Digital &amp; embedded</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" />
+  <img src="https://img.shields.io/badge/Verilog-F7DF1E?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vivado-Zynq--7000_·_PYNQ--Z2-CC0000?style=for-the-badge" />
+</p>
 
-### 🌐 Web
-| Repo | What's inside | Stack |
-|---|---|---|
-| [**DHANAK2K27**](https://github.com/Yuvraj2412/DHANAK2K27) | Full-stack event website | `Web` |
-| [**IIST-GATE-Test-Series**](https://github.com/Yuvraj2412/IIST-GATE-Test-Series) | GATE test-series platform for IIST students | `Web` |
+<h3 align="center">🧰 Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
 
 ---
 
-## `~/stack`
+## `~/projects`
 
-<p>
-  <b>Languages</b><br>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Verilog-F7DF1E?style=for-the-badge&logoColor=black" />
+<h3 align="center">⭐ Featured</h3>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Yuvraj2412/DHANAK2K27"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Yuvraj2412&repo=DHANAK2K27&theme=tokyonight&bg_color=0d1117&hide_border=true" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Yuvraj2412/IIST-GATE-Test-Series"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Yuvraj2412&repo=IIST-GATE-Test-Series&theme=tokyonight&bg_color=0d1117&hide_border=true" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Yuvraj2412/SKYFORCE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Yuvraj2412&repo=SKYFORCE&theme=tokyonight&bg_color=0d1117&hide_border=true" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Yuvraj2412/Doppler-Compensated-Demodulation-and-Noise-Suppression-of-a-LEO-Satellite-Downlink-QPSK-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Yuvraj2412&repo=Doppler-Compensated-Demodulation-and-Noise-Suppression-of-a-LEO-Satellite-Downlink-QPSK-&theme=tokyonight&bg_color=0d1117&hide_border=true" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Yuvraj2412/Swarm-Project-in-going-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Yuvraj2412&repo=Swarm-Project-in-going-&theme=tokyonight&bg_color=0d1117&hide_border=true" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Yuvraj2412/Bottle_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Yuvraj2412&repo=Bottle_app&theme=tokyonight&bg_color=0d1117&hide_border=true" width="100%" /></a></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🗂️ More projects</b></summary>
+<br>
+
+| Repo | What's inside | Stack |
+|---|---|---|
+| [**Reaction-Timer-FPGA-Game**](https://github.com/Yuvraj2412/Reaction-Timer-FPGA-Game) | Reaction-time game with FSM-based control on a Zynq-7000 board | `Verilog` `Vivado` `FPGA` |
+| [**Hack_Orbital**](https://github.com/Yuvraj2412/Hack_Orbital) | Hackathon project (details coming soon) | |
+
+</details>
+
+---
+
+## `~/activity`
+
+<h3 align="center">🧊 3D contribution city</h3>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%" />
 </p>
 
-<p>
-  <b>Robotics &amp; AI</b><br>
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gazebo-FF6600?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-</p>
-
-<p>
-  <b>Hardware &amp; Tools</b><br>
-  <img src="https://img.shields.io/badge/Vivado-Zynq--7000-CC0000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LTspice-Circuit_Sim-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Altium-PCB_Design-A5915F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ADS-RF_Design-5A5A5A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<h3 align="center">🐍 Snake eating my commits</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuvraj2412/Yuvraj2412/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuvraj2412/Yuvraj2412/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Yuvraj2412/Yuvraj2412/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
 ---
@@ -119,9 +151,9 @@ status:     open to collaborations in aerospace, robotics & embedded systems
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=7A8B99&center=true&vCenter=true&width=600&lines=%2F%2F+built+with+ROS+2%2C+Verilog+and+too+much+coffee" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=7A8B99&center=true&vCenter=true&width=620&lines=%2F%2F+built+with+ROS+2%2C+Verilog+and+too+much+coffee;%2F%2F+let%27s+build+something+that+flies" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer&animation=twinkling" />
 </p>
